@@ -19,3 +19,7 @@ ruilin3@ualberta.ca Ruilin-Ma
 # Deliverables
 
 [Project Part 2 -- Preparation](https://github.com/CMPUT301W21T10/Project007/tree/main/Project%20Part%202%20--%20Preparation)
+
+# Backlog
+
+https://github.com/CMPUT301W21T10/Project007/projects/1
