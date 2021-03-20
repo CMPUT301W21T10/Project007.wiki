@@ -20,6 +20,8 @@ ruilin3@ualberta.ca Ruilin-Ma
 
 [Project Part 2 -- Preparation](https://github.com/CMPUT301W21T10/Project007/tree/main/Project%20Part%202%20--%20Preparation)
 
+[Project Part 3 -- Half-Way Checkpoint](https://github.com/CMPUT301W21T10/Project007/wiki/Deliverables-Project-Part-3----Half-Way-Checkpoint)
+
 # Backlog
 
 https://github.com/CMPUT301W21T10/Project007/projects/1
