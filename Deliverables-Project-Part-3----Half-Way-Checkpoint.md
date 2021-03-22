@@ -9,13 +9,13 @@ Your source code will be inspected. The code should conform to some consistent c
 For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
 
 # Test Cases:
-Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
+Done
 
 # Object-Oriented Design:
-Update your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. The diagram(s) will likely evolve.
+https://github.com/CMPUT301W21T10/Project007/blob/main/doc/project_uml_part3.png
 
 # Product Backlog:
-Update the requirements as appropriate. Note which user stories are done at this checkpoint.
+https://github.com/CMPUT301W21T10/Project007/projects/1
 
 # User Interface Mockups and Storyboard Sequences:
 Update these diagrams as appropriate.
