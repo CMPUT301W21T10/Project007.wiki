@@ -1,15 +1,4 @@
 # Deliverables
-Addressing Feedback:
-Address any TA feedback on the previous project part.
-
-# Code Base of Prototype:
-Your source code will be inspected. The code should conform to some consistent coding convention. Your prototype should provide something tangible to the user, supporting about half the requirements. Maintain the source code in your source repository.
-
-# Code Documentation:
-For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
-
-# Test Cases:
-Done
 
 # Object-Oriented Design:
 https://github.com/CMPUT301W21T10/Project007/blob/main/doc/project_uml_part3.png
@@ -27,4 +16,4 @@ https://github.com/CMPUT301W21T10/Project007/blob/main/Sprint%20Planning%20and%2
 During your team's assigned lab section in the week after the due date (or possibly at a mutually arranged time), you must demo your working prototype to your TA mentor. All team members have to attend the demo.
 
 # Tool use:
-Consistent use of tools such as github to track files. No use of google drive or dropbox to share files. Effective use of issue tracker. It must be clear that git and other tools were used.
+All working in git.
