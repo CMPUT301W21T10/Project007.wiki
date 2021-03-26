@@ -22,6 +22,9 @@ ruilin3@ualberta.ca Ruilin-Ma
 
 [Project Part 3 -- Half-Way Checkpoint](https://github.com/CMPUT301W21T10/Project007/wiki/Deliverables-Project-Part-3----Half-Way-Checkpoint)
 
+[Project Part 4 -- Final Checkpoint](https://github.com/CMPUT301W21T10/Project007/wiki/Project-Part-4----Final-Checkpoint)
+
+
 # Backlog
 
 https://github.com/CMPUT301W21T10/Project007/projects/1
