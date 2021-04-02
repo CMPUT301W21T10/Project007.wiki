@@ -16,7 +16,7 @@ Write runnable tests for your model and control classes. Provide intent tests fo
 Update your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. Include notes on the use of design patterns among the classes.
 
 ## Product Backlog:
-Update the requirements as appropriate. Note which user stories are done at this checkpoint.
+https://github.com/CMPUT301W21T10/Project007/projects/1
 
 ## User Interface Mockups and Storyboards:
 Update these diagrams as appropriate.
