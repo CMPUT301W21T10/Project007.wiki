@@ -20,6 +20,7 @@ https://github.com/CMPUT301W21T10/Project007/projects/1
 
 ## User Interface Mockups and Storyboards:
 Update these diagrams as appropriate.
+https://github.com/CMPUT301W21T10/Project007/blob/main/Storyboard.png
 
 ## Sprint Planning and Reviews:
 Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
