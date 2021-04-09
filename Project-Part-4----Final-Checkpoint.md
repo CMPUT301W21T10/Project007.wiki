@@ -13,7 +13,7 @@ java docs: https://github.com/CMPUT301W21T10/Project007/blob/main/code/javadocs/
 Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
 
 ## Object-Oriented Design:
-https://github.com/CMPUT301W21T10/Project007/blob/main/project_uml-2.png
+https://github.com/CMPUT301W21T10/Project007/blob/main/project007uml.png
 Update your object-oriented design using a UML class diagram (or diagrams), including details on key attributes and methods. Add notes as appropriate to clarify. Include notes on the use of design patterns among the classes.
 
 ## Product Backlog:
