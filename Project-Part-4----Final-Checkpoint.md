@@ -7,7 +7,7 @@ Address any TA feedback on the previous project part.
 Your source code will be inspected. The code should conform to some consistent coding convention. Maintain the source code in your source repository.
 
 ## Code Documentation:
-For each source file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
+java docs: https://github.com/CMPUT301W21T10/Project007/blob/main/code/javadocs/index.html
 
 ## Test Cases:
 Write runnable tests for your model and control classes. Provide intent tests for the requirements you have done. Deliver the test code to your source repository. If you have test data files, also include those. Test data should be realistic.
