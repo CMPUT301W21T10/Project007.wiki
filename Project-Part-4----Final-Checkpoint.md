@@ -25,5 +25,7 @@ https://github.com/CMPUT301W21T10/Project007/blob/main/Storyboard.png
 Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
 
 ## Demonstration:
+https://www.youtube.com/watch?v=oTrUELGC-c4
+
 Record an engaging demo. The final prototype should show the usability of its user interface and the degree to which its functionality fulfills the user's needs. All team members must contribute to the demo.
 Tool Use: consistent tool use throughout the project, including github, the issue tracker, etc. No circumvention by using email or google drive to share code.
